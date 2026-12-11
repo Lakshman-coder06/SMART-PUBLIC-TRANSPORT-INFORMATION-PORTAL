@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Schedules | Smart Transport Portal</title>
+  <meta name="description" content="Smart Public Transport Information Portal for Chennai buses (sample data).">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+  <a class="logo" href="index.html"><span>🚌</span>Smart Transport Portal</a>
+  <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">☰</button>
+  <nav class="nav" id="main-nav" aria-label="Main"><a href="index.html">Home</a><a href="routes.html">Routes</a><a href="planner.html">Planner</a><a href="schedules.html">Schedules</a><a href="fares.html">Fares</a><a href="map.html">Map</a><a href="favourites.html">Favourites</a><a href="about.html">About</a></nav>
+</div></header>
+<main class="container">
+<h1 class="page-title">Bus schedules</h1><p class="lead">Filter departures by route, stop or time.</p>
+<p class="notice">Sample timetable generated from first bus, last bus and frequency. This is not live tracking or a verified MTC schedule.</p>
+<section class="card"><form id="schedule-form" class="form-row" novalidate>
+<div class="field"><label for="route">Route</label><select id="route" name="route"><option value="">All routes</option></select></div>
+<div class="field"><label for="q">Route or stop name</label><input id="q" name="q" placeholder="e.g. Guindy"></div>
+<div class="field"><label for="after">Departing after</label><input id="after" name="after" type="time"></div></form></section>
+<p id="schedule-count" class="lead" aria-live="polite"></p>
+<div class="card table-wrap"><table><thead><tr><th>Route</th><th>From</th><th>To</th><th>Departs</th><th>Arrives</th><th>Duration</th><th>Days</th></tr></thead><tbody id="schedule-body"></tbody></table></div>
+</main>
+<footer class="site-footer"><div class="container">Smart Public Transport Information Portal · Chennai bus edition · College project using sample data only</div></footer>
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/schedules.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+/* responsive.css – tablet and mobile layouts */
+@media (max-width:960px){
+  .nav-toggle{display:block}
+  .nav{display:none;position:absolute;top:64px;left:0;right:0;background:var(--navy);flex-direction:column;padding:8px 20px 16px}
+  .nav.open{display:flex}
+}
+@media (max-width:600px){
+  .hero{padding:22px}.hero h1{font-size:1.5rem}
+  .form-row .btn{width:100%}.card{padding:16px}
+  .section-title{flex-wrap:wrap}
+}

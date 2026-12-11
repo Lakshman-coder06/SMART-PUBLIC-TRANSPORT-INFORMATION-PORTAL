@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Favourites | Smart Transport Portal</title>
+  <meta name="description" content="Smart Public Transport Information Portal for Chennai buses (sample data).">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+  <a class="logo" href="index.html"><span>🚌</span>Smart Transport Portal</a>
+  <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">☰</button>
+  <nav class="nav" id="main-nav" aria-label="Main"><a href="index.html">Home</a><a href="routes.html">Routes</a><a href="planner.html">Planner</a><a href="schedules.html">Schedules</a><a href="fares.html">Fares</a><a href="map.html">Map</a><a href="favourites.html">Favourites</a><a href="about.html">About</a></nav>
+</div></header>
+<main class="container">
+<h1 class="page-title">Favourites and history</h1><p class="lead">Saved in this browser using Local Storage.</p>
+<section><div class="section-title"><h2>Favourite routes</h2></div><div id="fav-list" class="grid"></div></section>
+<section><div class="section-title"><h2>Recent searches</h2><button id="clear-recent" class="btn sm ghost" type="button">Clear history</button></div><div id="recent" class="grid"></div></section>
+</main>
+<footer class="site-footer"><div class="container">Smart Public Transport Information Portal · Chennai bus edition · College project using sample data only</div></footer>
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
